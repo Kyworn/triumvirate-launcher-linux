@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Triumvirate WoW
+Exec=/path/to/triumvirate.sh
+Icon=applications-games
+Type=Application
+Categories=Game;
+StartupNotify=true
